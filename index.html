@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightPath | Academic & Tutoring Services</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .welcome {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #E8F5F4;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>BrightPath</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="welcome">
+            <h1>Welcome to BrightPath</h1>
+            <p>Your Journey Towards Academic Excellence Starts Here.</p>
+            <button onclick="showMessage()">Explore Our Services</button>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>BrightPath provides quality academic tutoring and learning support to help students achieve their educational goals.</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+
+            <div class="service-container">
+                <div class="service-card">
+                    <h3>Online Tutoring</h3>
+                    <p>Learn from experienced tutors through convenient online classes.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Exam Preparation</h3>
+                    <p>Prepare for examinations with structured lessons and practice.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Academic Support</h3>
+                    <p>Get guidance with homework, assignments and difficult topics.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us">
+            <h2>Why Choose BrightPath?</h2>
+            <p>Personalised learning, flexible schedules and student-focused teaching.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required minlength="2">
+
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <textarea id="message" placeholder="Your Message" required minlength="10"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p id="formMessage"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BrightPath. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Inline CSS demonstration -->
+    <p style="text-align:center; color:gray; font-size:12px;">
+        Learn. Grow. Succeed.
+    </p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

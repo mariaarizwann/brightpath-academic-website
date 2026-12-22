@@ -1,0 +1,155 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F8FA;
+    color: #1E293B;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: #123047;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #5EEAD4;
+}
+
+/* WELCOME SECTION */
+.welcome h1 {
+    color: #123047;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+button {
+    background-color: #0F766E;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #115E59;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #123047;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* SERVICES */
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: white;
+    border: 1px solid #D6E3E8;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px;
+    width: 280px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+    color: #0F766E;
+    margin-bottom: 12px;
+}
+
+/* CONTACT FORM */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 13px;
+    border: 1px solid #CBD5E1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #123047;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .welcome h1 {
+        font-size: 30px;
+    }
+}

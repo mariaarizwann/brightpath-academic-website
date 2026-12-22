@@ -1,0 +1,17 @@
+
+PROJECT: BrightPath - Academic & Tutoring Services Website
+
+PROMPT 1: BUSINESS IDENTITY
+Generate a professional brand identity for a fictional academic tutoring business called BrightPath. The business provides online tutoring, exam preparation and academic support.
+
+PROMPT 2: WEBSITE CONTENT
+Generate professional and engaging website headings and content for Home, About Us, Our Services and Why Choose Us sections.
+
+PROMPT 3: SERVICE DESCRIPTIONS
+Write short and informative descriptions for online tutoring, exam preparation and academic support services.
+
+PROMPT 4: CONTACT INFORMATION
+Generate suitable sample contact information and a friendly contact form message for BrightPath.
+
+PROMPT 5: WEBSITE DESIGN
+Suggest a clean and professional website design using navy blue, teal and white colours.
